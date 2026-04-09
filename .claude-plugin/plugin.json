@@ -1,0 +1,31 @@
+{
+  "name": "conda-manager",
+  "version": "0.1.0",
+  "description": "Claude Code plugin for managing, auditing, and optimising Conda environments — list, validate, compare, backup, and clean up environments with AI assistance.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "email": "public@danielrosehill.com",
+    "url": "https://danielrosehill.com"
+  },
+  "license": "MIT",
+  "commands": [
+    "./commands/setup-conda.md",
+    "./commands/verify-conda.md",
+    "./commands/list-envs.md",
+    "./commands/check-env-health.md",
+    "./commands/validate-env.md",
+    "./commands/compare-envs.md",
+    "./commands/find-duplicates.md",
+    "./commands/suggest-envs.md",
+    "./commands/cleanup-broken.md",
+    "./commands/backup-envs.md"
+  ],
+  "keywords": [
+    "conda",
+    "python",
+    "environments",
+    "package-management",
+    "ml",
+    "ai"
+  ]
+}
